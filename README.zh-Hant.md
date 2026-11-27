@@ -17,6 +17,12 @@ WordTrail HK 是面向繁體中文和英語學習的瀏覽器練習工具。孩�
 - **錯題複習**：按繁體中文和英文分別查看錯題、今天到期的題目與掌握狀態；可手動加入字詞，按第 1、3、7 天的關卡複習，並列印或匯出 PDF 練習紙。
 - **我的**：查看近期練習概覽和內容數量。
 
+![alt text](9ba041a69713646aff011623d38246a8-1.jpg)
+![alt text](befb3de71e292ee82c12307ea43a6063.jpg)
+![alt text](ef32fbe46d5c343e9611907a60687436.jpg)
+![alt text](07f9ea79dcabfb530a59cabf09028d51.jpg)
+![alt text](56b8f86e8a10a9f3f66e094432e89ac5.jpg)
+
 ## 本機執行
 
 需要 Node.js。專案沒有需要安裝的 npm 套件。
